@@ -1,0 +1,13 @@
+{
+  "name": "Puzzle Path by Miaoxii",
+  "short_name": "Puzzle Path",
+  "description": "Seven free online puzzle games on one board-game track, made by Miaoxii.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "og-image.png", "sizes": "1200x630", "type": "image/png" }
+  ]
+}

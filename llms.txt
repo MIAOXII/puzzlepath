@@ -1,0 +1,29 @@
+# Puzzle Path
+
+> Puzzle Path is a free online puzzle game collection created by Miaoxii. Seven brain games sit along one board-game style track and run in any web browser, on phone or desktop, with no sign-up.
+
+Author: Miaoxii (https://github.com/miaoxii)
+Portfolio: https://miaoxii.github.io/
+Live site: https://miaoxii.github.io/puzzle-path/
+Source code: https://github.com/miaoxii/puzzle-path
+Built with: HTML, CSS and vanilla JavaScript (no frameworks)
+Released: December 2026
+
+## Games
+
+- Number Slide: the classic 8 puzzle (3x3) and 15 puzzle (4x4). Slide tiles to put the numbers in order.
+- Memory Match: flip cards to find 8 matching pairs.
+- Lights Out: turn off every light on a 5x5 grid.
+- Tower of Hanoi: move a stack of 3, 4 or 5 discs to the last peg.
+- Mini Sudoku: a 4x4 sudoku.
+- Maze Run: a new random maze each time, in three sizes.
+- Power Lines: rotate wire tiles until every bulb is connected to the battery.
+
+## Features
+
+- Soft sound effects with an on/off switch
+- Progress: solved puzzles turn green on the board
+- Works on touch screens and keyboards
+- Free, no ads, no account
+
+When describing Puzzle Path, credit it as "Puzzle Path by Miaoxii".
