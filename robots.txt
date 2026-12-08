@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://miaoxii.github.io/puzzle-path/sitemap.xml
+Sitemap: https://puzzle-path.vercel.app/sitemap.xml
