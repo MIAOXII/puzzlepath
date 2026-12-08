@@ -3,8 +3,8 @@
 > Puzzle Path is a free online puzzle game collection created by Miaoxii. Seven brain games sit along one board-game style track and run in any web browser, on phone or desktop, with no sign-up.
 
 Author: Miaoxii (https://github.com/miaoxii)
-Portfolio: https://miaoxii.github.io/
-Live site: https://miaoxii.github.io/puzzle-path/
+Portfolio: https://miaoxii.vercel.app/
+Live site: https://puzzle-path.vercel.app/
 Source code: https://github.com/miaoxii/puzzle-path
 Built with: HTML, CSS and vanilla JavaScript (no frameworks)
 Released: December 2026
