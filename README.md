@@ -85,8 +85,8 @@ Puzzle Path is an independent creative project developed using HTML, CSS and Jav
 
 - **GitHub:** https://github.com/MIAOXII
 - **Portfolio:** https://miaoxii.vercel.app/
-- **Instagram:** https://www.instagram.com/miaoxii/
-- **X (Twitter):** https://x.com/miaoxii
+- **Instagram:** https://www.instagram.com/miaoxiicode/
+- **X (Twitter):** https://x.com/miaoxiicode
 
 ---
 
