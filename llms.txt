@@ -5,7 +5,7 @@
 Author: Miaoxii (https://github.com/miaoxii)
 Portfolio: https://miaoxii.vercel.app/
 Live site: https://puzzle-path.vercel.app/
-Source code: https://github.com/miaoxii/puzzle-path
+Source code: https://github.com/miaoxii/puzzlepath
 Built with: HTML, CSS and vanilla JavaScript (no frameworks)
 Released: December 2026
 
