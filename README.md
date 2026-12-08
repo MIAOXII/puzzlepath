@@ -1,48 +1,116 @@
+
 # Puzzle Path 🧩
+### Free Online Puzzle Games by MIAOXII
 
-**Puzzle Path** is a free online puzzle game collection by **[Miaoxii](https://github.com/miaoxii)**.
-Seven brain games sit along one winding board-game track. Pick a stop and play.
+**Puzzle Path** is a free online puzzle game collection designed and developed by **[MIAOXII](https://github.com/MIAOXII)**.
 
-**Play it:** https://puzzle-path.vercel.app/
+Explore seven interactive brain games on one winding board-game track. Challenge your logic, memory, problem-solving skills and strategic thinking — all directly in your browser.
 
-![Puzzle Path preview](og-image.png)
+🎮 **[PLAY PUZZLE PATH](https://puzzle-path.vercel.app/)**
 
-## Games
+![Puzzle Path - Free Online Puzzle Games](og-image.png)
 
-| # | Game | What you do |
-|---|------|-------------|
-| 01 | Number Slide | Classic 8 puzzle (3×3) and 15 puzzle (4×4) |
-| 02 | Memory Match | Find all 8 matching pairs |
-| 03 | Lights Out | Switch off every light |
-| 04 | Tower of Hanoi | Move 3, 4 or 5 discs to the last peg |
-| 05 | Mini Sudoku | 4×4 sudoku |
-| 06 | Maze Run | Random mazes in three sizes |
-| 07 | Power Lines | Turn wire tiles until every bulb lights up |
+---
 
-## Features
+## 🎯 GAMES COLLECTION
 
-- Board-game style map with progress (solved stops turn green)
-- Soft sound effects made with the Web Audio API, with a mute button
-- Works on phone, tablet and desktop
-- Plain HTML, CSS and JavaScript. No build step, no frameworks
+| # | Game | Description |
+|---|---|---|
+| 01 | Number Slide | Solve classic 8-puzzle (3×3) and 15-puzzle (4×4) challenges. |
+| 02 | Memory Match | Find all 8 matching pairs using your memory. |
+| 03 | Lights Out | Switch off every light to solve the puzzle. |
+| 04 | Tower of Hanoi | Solve disc-moving challenges with 3, 4 or 5 discs. |
+| 05 | Mini Sudoku | Complete a fun and challenging 4×4 Sudoku grid. |
+| 06 | Maze Run | Navigate randomly generated mazes in three sizes. |
+| 07 | Power Lines | Rotate wire tiles to connect and light up every bulb. |
 
-## Run locally
+---
 
-Open `index.html` in any browser.
+## ✨ FEATURES
 
-## Deploy on GitHub Pages
+- Seven different browser-based puzzle games.
+- Interactive board-game style map.
+- Progress tracking across completed games.
+- Solved stops turn green on the game map.
+- Soft sound effects powered by the Web Audio API.
+- Built-in mute controls.
+- Responsive design for mobile, tablet and desktop.
+- Free to play directly in your browser.
+- No installation or account required.
+- Lightweight implementation using HTML, CSS and JavaScript.
 
-1. Create a repository named `puzzle-path` and upload every file from this folder.
-2. Go to **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-3. The site goes live at `https://miaoxii.github.io/puzzle-path/`.
+---
 
-If your GitHub username or site address is different, find and replace
-`https://miaoxii.github.io/puzzle-path/` in `index.html`, `robots.txt`, `sitemap.xml` and `llms.txt`.
+## 🛠️ TECHNOLOGIES
 
-## Author
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Web Audio API
+- Responsive Web Design
 
-Designed and developed by **Miaoxii**.
-- GitHub: https://github.com/miaoxii
-- Portfolio: https://miaoxii.vercel.app/
+No frameworks or build tools required.
 
-© 2026 Miaoxii. All rights reserved.
+---
+
+## 🚀 RUN LOCALLY
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/MIAOXII/puzzlepath.git
+   ```
+
+2. Open the project folder.
+
+3. Open `index.html` in your browser.
+
+---
+
+## 🌐 LIVE DEMO
+
+Play Puzzle Path online:
+
+**https://puzzle-path.vercel.app/**
+
+---
+
+## 👩‍💻 ABOUT THE CREATOR
+
+**MIAOXII** is a Frontend Developer and Creative Web Designer interested in building interactive websites, browser-based games and thoughtful digital experiences.
+
+Puzzle Path is an independent creative project developed using HTML, CSS and JavaScript.
+
+### CONNECT WITH MIAOXII
+
+- **GitHub:** https://github.com/MIAOXII
+- **Portfolio:** https://miaoxii.vercel.app/
+- **Instagram:** https://www.instagram.com/miaoxii/
+- **X (Twitter):** https://x.com/miaoxii
+
+---
+
+## 📌 PROJECT INFORMATION
+
+| Detail | Information |
+|---|---|
+| Project | Puzzle Path |
+| Creator | MIAOXII |
+| Category | Online Puzzle Games |
+| Games | 7 |
+| Platform | Web Browser |
+| Technologies | HTML, CSS, JavaScript |
+| Availability | Free Online Game |
+| Hosting | Vercel |
+
+---
+
+<div align="center">
+
+**Think · Play · Solve · Repeat**
+
+Created with creativity by **MIAOXII**
+
+© 2026 MIAOXII. All Rights Reserved.
+
+</div>
