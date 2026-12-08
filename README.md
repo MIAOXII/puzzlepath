@@ -3,7 +3,7 @@
 **Puzzle Path** is a free online puzzle game collection by **[Miaoxii](https://github.com/miaoxii)**.
 Seven brain games sit along one winding board-game track. Pick a stop and play.
 
-**Play it:** https://miaoxii.github.io/puzzle-path/
+**Play it:** https://puzzle-path.vercel.app/
 
 ![Puzzle Path preview](og-image.png)
 
