@@ -1,14 +1,23 @@
-
 # Puzzle Path 🧩
 ### Free Online Puzzle Games by MIAOXII
 
-**Puzzle Path** is a free online puzzle game collection designed and developed by **[MIAOXII](https://github.com/MIAOXII)**.
+![Live Demo](https://img.shields.io/badge/Play-Live%20Demo-brightgreen?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Hosted%20on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-Explore seven interactive brain games on one winding board-game track. Challenge your logic, memory, problem-solving skills and strategic thinking — all directly in your browser.
+**Puzzle Path** is a free online puzzle game collection and browser game built with HTML, CSS and JavaScript by **[MIAOXII](https://github.com/MIAOXII)**, a frontend developer.
+
+Explore seven interactive brain games on one winding board-game track. Challenge your logic, memory, problem-solving skills and strategic thinking, all directly in your browser. No download, no sign-up.
 
 🎮 **[PLAY PUZZLE PATH](https://puzzle-path.vercel.app/)**
 
-![Puzzle Path - Free Online Puzzle Games](og-image.png)
+📸 **[WATCH THE REEL ON INSTAGRAM](https://www.instagram.com/reel/Dgump7NOEvg/?knvt=bWM5M3FuemI3bXEx)**
+
+💼 **[VIEW MIAOXII'S PORTFOLIO](https://miaoxii.vercel.app/)**
+
+![Puzzle Path - Free Online Puzzle Games by MIAOXII](og-image.png)
 
 ---
 
@@ -75,6 +84,22 @@ Play Puzzle Path online:
 
 ---
 
+## ❓ FAQ
+
+**What is Puzzle Path?**
+Puzzle Path is a free browser puzzle game collection by MIAOXII with seven games: Number Slide, Memory Match, Lights Out, Tower of Hanoi, Mini Sudoku, Maze Run and Power Lines.
+
+**Is Puzzle Path free to play?**
+Yes. It is completely free, runs in your browser and needs no account or installation.
+
+**Does it work on mobile?**
+Yes. The design is responsive and works on phones, tablets and desktops.
+
+**Who made Puzzle Path?**
+Puzzle Path was designed and developed by MIAOXII, a frontend developer building interactive websites and browser games with HTML, CSS and JavaScript.
+
+---
+
 ## 👩‍💻 ABOUT THE CREATOR
 
 **MIAOXII** is a Frontend Developer and Creative Web Designer interested in building interactive websites, browser-based games and thoughtful digital experiences.
@@ -102,6 +127,12 @@ Puzzle Path is an independent creative project developed using HTML, CSS and Jav
 | Technologies | HTML, CSS, JavaScript |
 | Availability | Free Online Game |
 | Hosting | Vercel |
+
+---
+
+## 🔎 KEYWORDS
+
+`miaoxii` · `puzzle path` · `free online puzzle games` · `browser puzzle game` · `javascript game` · `html css javascript project` · `frontend developer portfolio` · `sudoku` · `tower of hanoi` · `lights out` · `memory match` · `maze game` · `number slide puzzle`
 
 ---
 
